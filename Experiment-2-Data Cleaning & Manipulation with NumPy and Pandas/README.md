@@ -2,8 +2,6 @@
 
 **C.RITHEEP REDDY** · **25MVCSD0010**
 
-Code, data and sample screenshots from [yagnasribitra-cell/FADA-LAB-EXPERIMNETS](https://github.com/yagnasribitra-cell/FADA-LAB-EXPERIMNETS).
-
 ## Aim
 To perform data cleaning and manipulation using NumPy and Pandas on a real-world Titanic dataset.
 
