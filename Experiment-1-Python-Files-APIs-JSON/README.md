@@ -2,8 +2,6 @@
 
 **C.RITHEEP REDDY** · **25MVCSD0010**
 
-Code, data and sample screenshots from [yagnasribitra-cell/FADA-LAB-EXPERIMNETS](https://github.com/yagnasribitra-cell/FADA-LAB-EXPERIMNETS).
-
 ## Aim
 Write a Python script that reads student records from a CSV file, calculates each student's total marks and grade using functions, lists and dictionaries, fetches supplementary information from a public REST API, and saves the combined result in a JSON file.
 
